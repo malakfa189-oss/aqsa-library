@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فهرس الكتب | مكتبة جامعة الأقصى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h12a2 2 0 0 1 2 2v14H7a2 2 0 0 0-2 2V3zm2 2v11h10V5H7z"/></svg>
+        <span>مكتبة جامعة الأقصى</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="القائمة">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="books.html" aria-current="page">الكتب</a></li>
+          <li><a href="contact.html">استعارة وتواصل</a></li>
+          <li><a href="#myShelfTitle">رفّي <span class="badge" data-fav-badge hidden>0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>فهرس الكتب</h1>
+      <p>ابحث بعنوان الكتاب أو فلتر حسب التصنيف. مرّر على الكتاب ليلتفّ، واضغط القلب لحفظه في رفّك.</p>
+    </section>
+
+    <form class="filters" id="filters" role="search">
+      <div class="search-box">
+        <label for="search">بحث</label>
+        <input type="search" id="search" placeholder="مثال: قواعد البيانات">
+      </div>
+      <div>
+        <label for="category">التصنيف</label>
+        <select id="category"><option value="">الكل</option></select>
+      </div>
+      <div class="check">
+        <input type="checkbox" id="onlyAvailable">
+        <label for="onlyAvailable">المتوفر فقط</label>
+      </div>
+    </form>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="shelf-grid" id="results"></div>
+
+    <section class="section my-shelf" aria-labelledby="myShelfTitle">
+      <h2 id="myShelfTitle">رفّي الشخصي ♥</h2>
+      <p id="shelfEmpty" class="note">رفّك فاضي. اضغط على القلب فوق أي كتاب ليظهر هون، وبيضل محفوظ حتى لو سكّرت الصفحة.</p>
+      <div class="shelf-grid" id="myShelf"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>مكتبة جامعة الأقصى – غزة، فلسطين</p>
+      <p>مشروع مساق تطوير الويب 1 · تصميم ملك العسلي</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

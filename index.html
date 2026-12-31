@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكتبة جامعة الأقصى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h12a2 2 0 0 1 2 2v14H7a2 2 0 0 0-2 2V3zm2 2v11h10V5H7z"/></svg>
+        <span>مكتبة جامعة الأقصى</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="القائمة">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+          <li><a href="books.html">الكتب</a></li>
+          <li><a href="contact.html">استعارة وتواصل</a></li>
+          <li><a href="books.html">رفّي <span class="badge" data-fav-badge hidden>0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">مكتبة جامعة الأقصى · غزة</p>
+          <h1>اسحب كتابك من الرف</h1>
+          <p>تصفّح كتب مساقات الجامعة، احفظ المفضلة على رفّك الشخصي، واطلب الاستعارة من نفس الموقع.</p>
+          <div class="actions">
+            <a class="btn" href="books.html">تصفّح الكتب</a>
+            <button class="btn btn-ghost" id="surprise" type="button">فاجئني بكتاب</button>
+          </div>
+        </div>
+        <div class="bod">
+          <p class="bod-label">كتاب اليوم</p>
+          <div id="bookOfDay"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <ul class="stats-grid">
+          <li><strong id="statBooks">0</strong><span>كتاب</span></li>
+          <li><strong id="statCourses">0</strong><span>تصنيف</span></li>
+          <li><strong id="statAvailable">0</strong><span>متوفر الآن</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>على الرف الآن</h2>
+        <div class="shelf-grid" id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>الكتب حسب التصنيف</h2>
+        <ul class="chips" id="courseList"></ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>كيف تستعير كتاباً؟</h2>
+        <ol class="steps">
+          <li><strong>اختر كتابك</strong><br>من فهرس الكتب، وتأكد أنه متوفر.</li>
+          <li><strong>املأ نموذج الاستعارة</strong><br>باسمك ورقمك الجامعي وبريدك.</li>
+          <li><strong>استلم الكتاب</strong><br>من أمين المكتبة في الموعد المحدد.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>مكتبة جامعة الأقصى – غزة، فلسطين</p>
+      <p>مشروع مساق تطوير الويب 1 · تصميم ملك العسلي</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

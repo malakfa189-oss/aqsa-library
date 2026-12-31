@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>استعارة وتواصل | مكتبة جامعة الأقصى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h12a2 2 0 0 1 2 2v14H7a2 2 0 0 0-2 2V3zm2 2v11h10V5H7z"/></svg>
+        <span>مكتبة جامعة الأقصى</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="القائمة">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="books.html">الكتب</a></li>
+          <li><a href="contact.html" aria-current="page">استعارة وتواصل</a></li>
+          <li><a href="books.html">رفّي <span class="badge" data-fav-badge hidden>0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>طلب استعارة</h1>
+      <p>املأ البيانات واختر الكتاب. الكتب المتوفرة فقط بتظهر في القائمة.</p>
+    </section>
+
+    <div class="contact-grid">
+      <section class="card" aria-labelledby="formTitle">
+        <h2 id="formTitle">نموذج الاستعارة</h2>
+        <form id="borrowForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fname">الاسم الكامل</label>
+              <input type="text" id="fname" name="name" autocomplete="name" required>
+              <p class="err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="fsid">الرقم الجامعي</label>
+              <input type="text" id="fsid" name="sid" inputmode="numeric" required>
+              <p class="err" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="femail">البريد الإلكتروني</label>
+            <input type="email" id="femail" name="email" autocomplete="email" placeholder="name@example.com" required>
+            <p class="err" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="fbook">الكتاب</label>
+            <select id="fbook" name="book" required><option value="">اختر كتاباً</option></select>
+            <p class="err" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="fdays">مدة الاستعارة</label>
+            <select id="fdays" name="days">
+              <option value="7">7 أيام</option>
+              <option value="14" selected>14 يوماً</option>
+              <option value="21">21 يوماً</option>
+            </select>
+            <p class="err"></p>
+          </div>
+
+          <div class="field">
+            <label for="fmsg">ملاحظات (اختياري)</label>
+            <textarea id="fmsg" name="message"></textarea>
+          </div>
+
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+        <div class="form-result" id="formResult" role="status" hidden></div>
+      </section>
+
+      <aside class="card" aria-labelledby="infoTitle">
+        <h2 id="infoTitle">معلومات المكتبة</h2>
+        <ul class="info-list">
+          <li><b>الموقع</b>جامعة الأقصى، غزة، فلسطين</li>
+          <li><b>ساعات الدوام (مثال)</b>الأحد – الخميس، من 8:00 صباحاً إلى 2:00 ظهراً</li>
+          <li><b>مدة الاستعارة</b>من 7 إلى 21 يوماً حسب الكتاب</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>مكتبة جامعة الأقصى – غزة، فلسطين</p>
+      <p>مشروع مساق تطوير الويب 1 · تصميم ملك العسلي</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
